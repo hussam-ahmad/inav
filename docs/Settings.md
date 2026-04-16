@@ -695,6 +695,7 @@ ADC, VIRTUAL, FAKE, ESC, SMARTPORT, CAN, NONE. The virtual current sensor, once 
 | FAKE |  |
 | ESC |  |
 | SMARTPORT |  |
+| CAN |  |
 
 ---
 
@@ -780,6 +781,7 @@ Defines debug values exposed in debug variables (developer / debugging setting)
 | GPS |  |
 | LULU |  |
 | SBUS2 |  |
+| OSD_REFRESH |  |
 
 ---
 
@@ -872,9 +874,12 @@ Re-purpose the craft name field for messages.
 
 The speed of the CANbus network in kbps. Set all devices to the same speed. 
 
-| Default | Min | Max |
-| --- | --- | --- |
-| 1000 |  |  |
+| Allowed Values |  |
+| --- | --- |
+| 125 |  |
+| 250 |  |
+| 500 |  |
+| 1000 | Default |
 
 ---
 
@@ -1859,6 +1864,7 @@ Which GPS protocol to be used.
 | UBLOX | Default |
 | MSP |  |
 | FAKE |  |
+| DRONECAN |  |
 
 ---
 
@@ -6711,6 +6717,16 @@ Which aux channel to use to change serial output & baud rate (MSP / Telemetry). 
 
 ---
 
+### terrain_enabled
+
+Enable load terrain data from SD card
+
+| Default | Min | Max |
+| --- | --- | --- |
+| OFF | OFF | ON |
+
+---
+
 ### thr_comp_weight
 
 Weight used for the throttle compensation based on battery voltage. See the [battery documentation](Battery.md#automatic-throttle-compensation-based-on-battery-voltage)
@@ -6934,6 +6950,7 @@ Vbat voltage source. Possible values: `NONE`, `ADC`, `SMARTPORT`, `ESC`, 'CAN'. 
 | ESC |  |
 | FAKE |  |
 | SMARTPORT |  |
+| CAN |  |
 
 ---
 
